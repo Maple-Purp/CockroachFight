@@ -1,0 +1,36 @@
+# Tasks
+
+- [x] Inspect "bean" project (battle-of-the-beans) <!-- id: 7 -->
+    - [x] Identify recently modified files <!-- id: 8 -->
+    - [x] Find unfinished/partial implementations <!-- id: 9 -->
+    - [x] Determine current functionality vs last task <!-- id: 10 -->
+- [x] Implement Cockroach Boss <!-- id: 11 -->
+    - [x] Enhance Boss AI (Jump/Charge) in Bosses.js <!-- id: 12 -->
+    - [x] Integrate Boss into Game.js (Spawn/Update/Draw) <!-- id: 13 -->
+    - [x] Implement Player-Boss Collision & Damage logic <!-- id: 14 -->
+    - [x] Verify Boss Fight <!-- id: 15 -->
+- [x] Polish Boss Fight <!-- id: 16 -->
+    - [x] Create Particle System (Particle.js) <!-- id: 17 -->
+    - [x] Implement Boss Death Explosion <!-- id: 18 -->
+    - [x] Add Camera Shake effect (optional) <!-- id: 19 -->
+- [x] Add Sound Effects <!-- id: 20 -->
+    - [x] Create AudioController class <!-- id: 21 -->
+    - [x] Generate/Integrate SFX (Jump, Hit, Explosion) <!-- id: 22 -->
+    - [x] Integrate Audio into Game.js and entities <!-- id: 23 -->
+- [x] Expand Level Design <!-- id: 24 -->
+    - [x] Update LevelManager to support scrolling <!-- id: 25 -->
+    - [x] Design a longer level (Kitchen Counter) <!-- id: 26 -->
+    - [x] Add Camera follow logic <!-- id: 27 -->
+    - [x] Trigger Boss Fight at end of level <!-- id: 28 -->
+- [x] Implement Player Projectile (Bean Shot) <!-- id: 29 -->
+    - [x] Create Projectile class <!-- id: 30 -->
+    - [x] Add shooting input to Player.js <!-- id: 31 -->
+    - [x] Implement Projectile-Boss Collision <!-- id: 32 -->
+    - [x] Add Shoot SFX <!-- id: 33 -->
+- [x] Final Polish & Cleanup <!-- id: 34 -->
+    - [x] Standardize cooldown timers (deltaTime) <!-- id: 35 -->
+- [x] Address User Feedback <!-- id: 37 -->
+    - [x] Fix Camera Vertical Follow (Center Player) <!-- id: 38 -->
+    - [x] Fix Bounds/Grey Area Issue <!-- id: 39 -->
+    - [x] Add Small Monsters (Minions) <!-- id: 40 -->
+    - [x] Expand Level with verticality and more platforms <!-- id: 41 -->

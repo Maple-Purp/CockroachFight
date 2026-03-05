@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Battle of the Beans</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <!-- The Game Canvas -->
+        <canvas id="game-canvas"></canvas>
+
+        <!-- HUD: Player Health -->
+        <div id="hud-player" class="hud hidden">
+            <div class="health-label">Player HP</div>
+            <div class="health-bar-container">
+                <div id="player-health-fill" class="health-fill player-fill"></div>
+            </div>
+        </div>
+
+        <!-- HUD: Boss Health -->
+        <div id="hud-boss" class="hud hidden">
+            <div class="health-label">CRUNCHY ROACH</div>
+            <div class="health-bar-container boss-container">
+                <div id="boss-health-fill" class="health-fill boss-fill"></div>
+            </div>
+        </div>
+
+        <!-- Overlays -->
+        <div id="overlay-start" class="overlay">
+            <div class="menu-card glass">
+                <h1>Battle of the Beans</h1>
+                <p>Use Arrow Keys to move.<br>Space to Flip Gravity.<br>Enter or Z to shoot over gaps and enemies.</p>
+                <p class="warning">Beware the Crunchy Roach at the end!</p>
+                <div class="char-select">
+                    <label>
+                        <input type="radio" name="character" value="boy" checked> Boy
+                    </label>
+                    <label>
+                        <input type="radio" name="character" value="girl"> Girl
+                    </label>
+                </div>
+                <button id="btn-start" class="btn primary">Start Game</button>
+            </div>
+        </div>
+
+        <div id="overlay-gameover" class="overlay hidden">
+            <div class="menu-card glass">
+                <h2>Game Over</h2>
+                <p>The bugs took over the kitchen...</p>
+                <button id="btn-restart-fail" class="btn primary">Restart</button>
+            </div>
+        </div>
+
+        <div id="overlay-victory" class="overlay hidden">
+            <div class="menu-card glass">
+                <h2>Victory!</h2>
+                <p>You squashed the Crunchy Roach!</p>
+                <button id="btn-restart-win" class="btn primary">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
